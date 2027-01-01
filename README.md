@@ -53,18 +53,19 @@ I’m **G. Rama Krishna Prasad**, a final-year B.Tech student who likes taking a
   <a href="https://techinmystyle.com/css%20in%20my%20style/index.html"><img src="./github-profile/CSS.png" width="150" alt="CSS In My Style"/></a>
   <a href="https://techinmystyle.com/javascript%20basic/index.html"><img src="./github-profile/JS-BEGINNERS.png" width="150" alt="JavaScript Basic"/></a>
   <a href="https://techinmystyle.com/javascript%20intermediate/index.html"><img src="./github-profile/JS-INTERMEDIATE.png" width="150" alt="JavaScript Intermediate"/></a>
+  <a href="https://techinmystyle.com/js-adv-course"><img src="./github-profile/JS-ADVANCE.png" width="150" alt="JavaScript Advance"/></a>
 </p>
 
 <details>
 <summary><b>📂 More on Tech In My Style: C, Java, Python, ML, Deep Learning, Data Science</b></summary>
 <br/>
 <p align="center">
-  <a href="https://techinmystyle.com/c/index.html"><img src="C.png" width="100" alt="C"/></a>
-  <a href="https://techinmystyle.com/java/index.html"><img src="JAVA.png" width="100" alt="Java"/></a>
-  <a href="https://techinmystyle.com/python/index.html"><img src="PYTHON.png" width="100" alt="Python"/></a>
-  <a href="https://techinmystyle.com/machine-learning/index.html"><img src="ML.png" width="100" alt="Machine Learning"/></a>
-  <a href="https://techinmystyle.com/deep-learning/index.html"><img src="DL.png" width="100" alt="Deep Learning"/></a>
-  <a href="https://techinmystyle.com/data-science/index.html"><img src="DSC.png" width="100" alt="Data Science"/></a>
+  <a href="https://techinmystyle.com/c/index.html"><img src="./github-profile/C.png" width="100" alt="C"/></a>
+  <a href="https://techinmystyle.com/java/index.html"><img src="./github-profile/JAVA.png" width="100" alt="Java"/></a>
+  <a href="https://techinmystyle.com/python/index.html"><img src="./github-profile/PYTHON.png" width="100" alt="Python"/></a>
+  <a href="https://techinmystyle.com/machine-learning/index.html"><img src="./github-profile/ML.png" width="100" alt="Machine Learning"/></a>
+  <a href="https://techinmystyle.com/deep-learning/index.html"><img src="./github-profile/DL.png" width="100" alt="Deep Learning"/></a>
+  <a href="https://techinmystyle.com/data-science/index.html"><img src="./github-profile/DSC.png" width="100" alt="Data Science"/></a>
 </p>
 </details>
 
