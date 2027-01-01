@@ -25,7 +25,7 @@ I’m **G. Rama Krishna Prasad**, a final-year B.Tech student who likes taking a
 ## 🚀 Featured project
 
 <a href="https://techinmystyle.com/">
-  <img src="assets/tims.svg" width="100%" alt="Tech In My Style: an educational platform. I designed it in Figma and worked on the frontend, optimization, logos and certificates in a 3-member team."/>
+  <img src="tims.svg" width="100%" alt="Tech In My Style: an educational platform. I designed it in Figma and worked on the frontend, optimization, logos and certificates in a 3-member team."/>
 </a>
 
 | What I did | Details |
