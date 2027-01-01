@@ -49,7 +49,7 @@ I’m **G. Rama Krishna Prasad**, a final-year B.Tech student who likes taking a
 ## 📚 Courses I designed and developed
 
 <p align="center">
-  <a href="https://techinmystyle.com/html%20in%20my%20style/index.html"><img src="HTML.png" width="150" alt="HTML In My Style"/></a>
+  <a href="https://techinmystyle.com/html%20in%20my%20style/index.html"><img src="./github-profile/HTML.png" width="150" alt="HTML In My Style"/></a>
   <a href="https://techinmystyle.com/css%20in%20my%20style/index.html"><img src="CSS.png" width="150" alt="CSS In My Style"/></a>
   <a href="https://techinmystyle.com/javascript%20basic/index.html"><img src="JS-BEGINNERS.png" width="150" alt="JavaScript Basic"/></a>
   <a href="https://techinmystyle.com/javascript%20intermediate/index.html"><img src="JS-INTERMEDIATE.png" width="150" alt="JavaScript Intermediate"/></a>
